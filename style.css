@@ -1,0 +1,323 @@
+@font-face {
+    font-family: 'chelseamarket';
+    src: url('https://fonts.gstatic.com/s/chelseamarket/v14/BCawqZsHqfr89WNP_IApC8tzKChiJg8.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 0 auto;
+    max-width: 60em;
+    width: 95%;
+    padding: 1em;
+    line-height: 1.6;
+}
+
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+header {
+    font-family: 'chelseamarket', sans-serif;
+    text-align: center;
+    font-size: 1.4em;
+    padding: 1em;
+    margin-bottom: 1.25em;
+}
+
+header p {
+    color: #5c3d28;
+}
+
+h2 {
+    font-family: 'chelseamarket', sans-serif;
+    font-size: 1.3em;
+    margin-top: 1.4em;
+    margin-bottom: 0.6em;
+    color: sienna;
+}
+
+h3 {
+    font-family: 'chelseamarket', sans-serif;
+    font-size: 1.15em;
+    margin-top: 1.2em;
+    margin-bottom: 0.6em;
+}
+
+h4 {
+    font-family: 'chelseamarket', sans-serif;
+    font-size: 1.05em;
+    margin-top: 0;
+    color: darkgreen;
+    margin-bottom: 0.5em;
+}
+
+p {
+    font-size: 1em;
+    margin-bottom: 0.9em;
+}
+
+.homeimg {
+    display: block;
+    margin: 1.25em auto;
+    width: 100%;
+    height: auto;
+}
+
+.otherimg {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1em;
+    margin-top: 1em;
+    margin-bottom: 1.5em;
+}
+
+.imgalign {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    width: 100%;
+}
+
+.imgalign img {
+    width: 100%;
+    height: auto;
+}
+
+.otherimg .imgcontent {
+    flex: 1;
+}
+
+.shopcard {
+    border: 1px solid #d8cfc4;
+    padding: 1em;
+    margin-bottom: 1em;
+}
+
+.famousdrink {
+    background-color: #f4efe6;
+    color: #2b2623;
+    padding: 0.65em 0.9em;
+    border-left: 5px solid #6f4e37;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 0.6em;
+    background: #efe8dc;
+    padding: 0.8em;
+    margin-bottom: 1.5em;
+}
+
+#container p,
+#container div {
+    padding: 0.5em 0.8em;
+    font-weight: bold;
+    margin: 0;
+}
+
+.wrapper {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1em;
+    padding: 0.4em;
+    margin-bottom: 1.5em;
+}
+
+.wrapper > div {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    padding: 1.1em;
+}
+
+a:link {
+    color: #5c3d28;
+    transition: font-size 0.2s ease;
+}
+
+a:visited {
+    color: #3a5a40;
+}
+
+a:hover {
+    color: #c85a17;
+    font-size: 1.05em;
+}
+
+a:active {
+    color: red;
+}
+
+.picker-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8em;
+    margin: 1.2em 0;
+}
+
+.interactive {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.coffee-choice {
+    background-color: #6f4e37;
+}
+
+.matcha-choice {
+    background-color: #3a6b35;
+}
+
+.result-card {
+    border: 2px solid #ccc;
+    padding: 1.25em;
+    margin-bottom: 1.5em;
+    transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+footer {
+    font-family: 'chelseamarket', sans-serif;
+    font-size: 0.85em;
+    text-align: center;
+    padding: 1em;
+    border-radius: 8px;
+    margin-top: 2.5em;
+    color: peru;
+}
+
+footer p {
+    font-size: 1.1em;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.6em;
+}
+
+body.lightmode {
+    background-color: #ffffff;
+    color: #1a1a1a;
+}
+
+body.darkmode {
+    background-color: #121212;
+    color: #f5f5f5;
+}
+
+body.darkmode header p,
+body.darkmode #intro-quote {
+    color: #e6ccb2;
+}
+
+body.darkmode h4 {
+    color: darkgreen;
+}
+
+body.darkmode a:link {
+    color: skyblue;
+}
+
+body.darkmode #container {
+    background-color: #efe8dc;
+    color: #e6ccb2;
+}
+
+body.darkmode .result-card {
+    background-color: #ffffff;
+    color: black;
+}
+
+body.darkmode .famousdrink {
+    background-color: #f4efe6;
+    color: #2b2623;
+}
+
+.colormodebutton {
+    background: none;
+    border: 2px solid currentColor;
+    border-radius: 8px;
+    padding: 6px 12px;
+    cursor: pointer;
+    color: inherit;
+    margin-top: 0.5em;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+}
+
+@media (min-width: 38em) {
+    .wrapper {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .picker-controls {
+        flex-direction: row;
+    }
+
+    footer ul {
+        flex-direction: row;
+        justify-content: center;
+        gap: 1.25em;
+    }
+}
+
+@media (min-width: 53em) {
+    body {
+        padding: 1.25em;
+    }
+
+    header {
+        font-size: 1.6em;
+        padding: 1.25em;
+    }
+
+    h2 {
+        font-size: 1.4em;
+    }
+
+    .homeimg {
+        width: 80%;
+    }
+
+    .otherimg {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 1.25em;
+    }
+
+    .imgalign {
+        width: 35%;
+        flex-shrink: 0;
+    }
+
+    #container {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .wrapper {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.8em;
+    }
+}

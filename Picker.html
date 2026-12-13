@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tomorrow's Cafe Picker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="lightmode">
+    <header>
+        <h1>Tomorrow's Cafe Picker</h1>
+        <p>Click Coffee or Matcha to Plan for Tomorrow's Drink Run</p>
+        <button id="modebutton" class="colormodebutton" type="button">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <span id="modelabel">Change Mode (Dark)</span>
+        </button>
+    </header>
+
+    <main>
+        <h2>Can't Decide Where to Go Tomorrow?</h2>
+        <p>We will randomly pick one of our favorite NYC cafes for you to visit tomorrow along with what to order</p>
+
+        <div class="picker-controls">
+            <button id="coffee-btn" class="interactive coffee-choice" type="button">Pick a Coffee Spot</button>
+            <button id="matcha-btn" class="interactive matcha-choice" type="button">Pick a Matcha Spot</button>
+        </div>
+
+        <div id="picker-result" class="result-card">
+            <h4 id="picked-cafe">Your Tomorrow's Cafe Pick</h4>
+            <p id="picked-address">Click either button above to get a cafe recommendation.</p>
+            <p id="picked-drink">We will also pair it with the shop's most viral drink!</p>
+            <p><a id="picked-link" href="https://witwhimsy.com/best-coffee-shop-in-new-york-city/">Check all cafes in NYC</a></p>
+        </div>
+
+        <img src="coffeemenu.jpg" srcset="coffeemenu.jpg 1x, coffeemenu2x.jpg 2x" width="800" height="500" alt="food" class="homeimg">
+    </main>
+
+    <footer>
+        <p>Explore More!</p>
+        <nav>
+        <ul>
+            <li><a href="index.html">Back to Homepage</a></li>
+            <li><a href="Explore.html">Explore NYC Cafes</a></li>
+            <li><a href="Picker.html">Tomorrow's Cafe Picker</a></li>
+        </ul>
+    </nav>
+    </footer>
+</body>
+</html>
